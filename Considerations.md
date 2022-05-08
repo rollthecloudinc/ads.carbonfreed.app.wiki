@@ -3,6 +3,8 @@ Classifieds overlaps with Sales (commerce platform). Classifieds will be built w
 Classifieds Features:
 * Search ads
 * Diverse Media (photos, video, AR, etc.)
+* Leads management
+* Anonymous communication between buyers and sellers
 
 Sales Features:
 * Cart
