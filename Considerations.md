@@ -3,3 +3,4 @@ Classifieds overlaps with Sales (commerce platform). Classifieds will be built w
 Sales Features:
 * online purchasing
 * product configuration and inventory management
+* fulfillment workflow
