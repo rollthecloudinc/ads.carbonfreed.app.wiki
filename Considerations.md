@@ -4,3 +4,5 @@ Sales Features:
 * online purchasing
 * product configuration and inventory management
 * fulfillment workflow
+  * digital goods
+  * physical goods
