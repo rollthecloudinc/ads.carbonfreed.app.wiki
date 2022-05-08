@@ -1,5 +1,8 @@
 Classifieds overlaps with Sales (commerce platform). Classifieds will be built with the intention of becoming a green ecommerce system.
 
+* RollwithClassifieds.com
+* RollwithSales.com
+
 Classifieds Features:
 * Search ads
 * Diverse Media (photos, video, AR, etc.)
