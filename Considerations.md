@@ -5,6 +5,7 @@ Classifieds Features:
 * Diverse Media (photos, video, AR, etc.)
 * Leads management
 * Anonymous communication between buyers and sellers
+* branded mini-sites w/ custom product types
 
 Sales Features:
 * Cart
